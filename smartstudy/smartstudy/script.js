@@ -132,17 +132,3 @@ document.getElementById("addBtn").addEventListener("click", function() {
 searchInput.addEventListener("input", displayTasks);
 filterTasks.addEventListener("change", displayTasks);
 
-displayTasks();
-function editTask(index) {
-    let newTask = prompt("Enter updated task:");
-
-    if (newTask === null || newTask.trim() === "") {
-        return;
-    }
-
-    tasks[index].text = newTask;
-
-    localStorage.setItem("tasks", JSON.stringify(tasks));
-
-    displayTasks();
-}
