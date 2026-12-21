@@ -7,74 +7,79 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f1f5f9;
-    color: #1e293b;
+    background: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
 }
 
 header {
-    background: #2563eb;
-    color: white;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
     text-align: center;
-    padding: 30px 15px;
+    padding: 40px 15px;
 }
 
 header h1 {
-    font-size: 32px;
-    margin-bottom: 8px;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #dbeafe;
 }
 
 .container {
-    max-width: 850px;
-    margin: 30px auto;
+    max-width: 900px;
+    margin: 35px auto;
     padding: 15px;
 }
 
 .stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
+    gap: 18px;
     margin-bottom: 25px;
 }
 
+.card, .planner, .tasks {
+    background: #1e293b;
+    padding: 24px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+}
+
 .card {
-    background: white;
-    padding: 22px 10px;
-    border-radius: 12px;
     text-align: center;
-    box-shadow: 0 3px 12px #00000010;
 }
 
 .card h3 {
-    font-size: 14px;
-    color: #64748b;
+    color: #94a3b8;
+    font-size: 15px;
 }
 
 .card p {
-    font-size: 27px;
+    color: #60a5fa;
+    font-size: 30px;
     font-weight: bold;
-    color: #2563eb;
-    margin-top: 10px;
+    margin-top: 12px;
 }
 
 .planner, .tasks {
-    background: white;
-    padding: 22px;
-    border-radius: 12px;
     margin-bottom: 22px;
-    box-shadow: 0 3px 12px #00000010;
 }
 
 h2 {
     margin-bottom: 18px;
-    font-size: 21px;
+    color: #60a5fa;
 }
 
-input {
+input, select {
     width: 100%;
-    padding: 13px;
-    margin-bottom: 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 7px;
+    padding: 14px;
+    margin-bottom: 14px;
+    background: #0f172a;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 8px;
     font-size: 15px;
 }
 
@@ -83,9 +88,9 @@ button {
     color: white;
     border: none;
     padding: 12px 18px;
-    border-radius: 7px;
+    border-radius: 8px;
     cursor: pointer;
-    font-size: 14px;
+    font-weight: bold;
 }
 
 button:hover {
@@ -94,10 +99,10 @@ button:hover {
 
 li {
     list-style: none;
-    background: #f8fafc;
-    padding: 14px;
-    border-radius: 8px;
-    margin-bottom: 10px;
+    background: #334155;
+    padding: 15px;
+    border-radius: 9px;
+    margin-bottom: 12px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -115,45 +120,31 @@ li.completed span {
     gap: 7px;
 }
 
-.delete-btn {
-    background: #dc2626;
-}
-
 .complete-btn {
     background: #16a34a;
 }
 
-footer {
-    text-align: center;
-    padding: 20px;
-    color: #64748b;
+.delete-btn {
+    background: #dc2626;
 }
 
-@media (max-width: 500px) {
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+@media (max-width: 550px) {
     .stats {
         grid-template-columns: 1fr;
     }
 
     header h1 {
-        font-size: 26px;
+        font-size: 28px;
     }
-}
-select {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
-    border: 1px solid #cbd5e1;
-    border-radius: 7px;
-    background: white;
-    font-size: 15px;
-}
 
-.task-actions button {
-    padding: 9px 12px;
-}
-
-@media (max-width: 400px) {
     .task-actions {
         width: 100%;
+        flex-wrap: wrap;
     }
 }
