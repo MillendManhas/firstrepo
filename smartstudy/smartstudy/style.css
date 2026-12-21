@@ -138,3 +138,22 @@ footer {
         font-size: 26px;
     }
 }
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: white;
+    font-size: 15px;
+}
+
+.task-actions button {
+    padding: 9px 12px;
+}
+
+@media (max-width: 400px) {
+    .task-actions {
+        width: 100%;
+    }
+}
